@@ -152,7 +152,7 @@ Kulti College, Kazi Nazrul University
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=nilanjankundu07&show_icons=true&theme=github_dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=nilanjankundu07\&show_icons=true\&theme=github_dark\&hide_border=true\&count_private=true)" alt="GitHub Stats" /> \</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=nilanjankundu07&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=nilanjankundu07\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub Stats" /> \</p>
 
 \<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nilanjankundu07&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nilanjankundu07\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages" /> \</p>
 
@@ -160,14 +160,17 @@ Kulti College, Kazi Nazrul University
 
 ## 🔥 GitHub Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=nilanjankundu07&theme=github-dark&hide_border=true](https://streak-stats.demolab.com?user=nilanjankundu07\&theme=github-dark\&hide_border=true)" alt="GitHub Streak" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=nilanjankundu07&theme=github-dark&hide_border=true](https://streak-stats.demolab.com?user=nilanjankundu07\&theme=github-dark\&hide_border=true)" alt="GitHub Streak" />
+\</p>
 
 ---
 
 ## 📈 GitHub Contribution Graph
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=nilanjankundu07&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=nilanjankundu07\&theme=github-compact\&hide_border=true)" alt="GitHub Contribution Graph" /> \</p>
-
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=nilanjankundu07&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=nilanjankundu07\&theme=github-compact\&hide_border=true)" alt="GitHub Contribution Graph" />
+\</p>
 ## 🧩 LeetCode Profile
 
 [![LeetCode](https://img.shields.io/badge/Solve_Problems_on_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/nilanjan_kundu07)
