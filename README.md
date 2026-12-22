@@ -1,3 +1,4 @@
+
 # 🌠 About Me
 
 - 🎓 Final-year MCA student at Asansol Engineering College (MAKAUT).
@@ -15,6 +16,7 @@
 ---
 
 ## 🌐 Connect With Me
+
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nilanjankundu111@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nilanjan-kundu-64241923a)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/nilanjan.07_/)
@@ -50,7 +52,6 @@
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![PyMySQL](https://img.shields.io/badge/PyMySQL-4479A1?style=flat)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat)
 
 ### 🌐 Frontend & Desktop Development
 
@@ -152,25 +153,32 @@ Kulti College, Kazi Nazrul University
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=nilanjankundu07&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=nilanjankundu07\&show_icons=true\&theme=github_dark\&hide_border=true)" alt="GitHub Stats" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nilanjankundu07&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nilanjankundu07&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nilanjankundu07\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Top Languages" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nilanjankundu07&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
 ## 🔥 GitHub Streak
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=nilanjankundu07&theme=github-dark&hide_border=true](https://streak-stats.demolab.com?user=nilanjankundu07\&theme=github-dark\&hide_border=true)" alt="GitHub Streak" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nilanjankundu07&theme=github-dark&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
 ## 📈 GitHub Contribution Graph
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=nilanjankundu07&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=nilanjankundu07\&theme=github-compact\&hide_border=true)" alt="GitHub Contribution Graph" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nilanjankundu07&theme=github-compact&hide_border=true" alt="GitHub Contribution Graph" />
+</p>
+
+---
+
 ## 🧩 LeetCode Profile
 
 [![LeetCode](https://img.shields.io/badge/Solve_Problems_on_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/nilanjan_kundu07)
